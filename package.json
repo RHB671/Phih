@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@gorhill/ubo-core": "^0.1.30"
+  }
+}
