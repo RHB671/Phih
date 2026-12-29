@@ -1,0 +1,4 @@
+# PHIH
+Heuristic phishing detector
+
+VERY EARLY WIP, NOT PRODUCTION READY IN ANY WAY SHAPE OR FORM
